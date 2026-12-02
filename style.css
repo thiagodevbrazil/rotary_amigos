@@ -53,3 +53,5 @@ footer .brand{display:block;margin-bottom:.4rem}
 .tier small{font-size:.8rem;font-weight:400}
 .tier em{opacity:.7;font-size:.85rem}
 .tier ul{margin-top:1rem;font-size:.92rem;padding-left:1.1rem}
+.price{font-weight:700;color:var(--ouro);font-size:1.2rem}
+.pix{max-width:300px;justify-self:center;border-radius:16px;background:#fff}
