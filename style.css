@@ -40,3 +40,16 @@ textarea{min-height:90px}
 footer{text-align:center;padding:3rem 1rem;border-top:1px solid rgba(240,185,74,.3)}
 footer .brand{display:block;margin-bottom:.4rem}
 @media(max-width:760px){.hero,.two{grid-template-columns:1fr}.nav nav a:not(.btn){display:none}.hero{text-align:center}.lead{margin-inline:auto}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin-top:2rem}
+.card{background:var(--bg2);border:1px solid rgba(240,185,74,.3);border-radius:14px;padding:1.6rem 1.2rem}
+.band .card{background:var(--bg)}
+.card h3{color:var(--ouro);font-size:1.4rem;margin-bottom:.4rem}
+.quote{font-family:'DM Serif Display',serif;font-size:1.4rem;max-width:700px;margin:0 auto 2rem;font-style:italic}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;margin-bottom:2.5rem;text-align:left}
+.tier{background:var(--bg);border:1px solid rgba(240,185,74,.3);border-radius:14px;padding:1.6rem 1.3rem}
+.tier.master{border:2px solid var(--ouro)}
+.tier h3{font-size:1.6rem;color:var(--ouro)}
+.tier b{display:block;font-size:1.8rem;margin:.3rem 0}
+.tier small{font-size:.8rem;font-weight:400}
+.tier em{opacity:.7;font-size:.85rem}
+.tier ul{margin-top:1rem;font-size:.92rem;padding-left:1.1rem}
