@@ -1,5 +1,5 @@
 // Troque pelo número real do WhatsApp (DDI+DDD+número)
-const WHATSAPP = "5584900000000";
+const WHATSAPP = "5584996331397";
 
 document.getElementById("form").addEventListener("submit", e => {
   e.preventDefault();
