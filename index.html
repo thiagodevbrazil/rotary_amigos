@@ -3,82 +3,76 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vinho Amigos | Rotary Club de Natal Reis Magos</title>
-<meta name="description" content="Projeto beneficente Vinho Amigos do Rotary Club de Natal Reis Magos. Brinde com propósito: reserve o seu vinho.">
+<title>Amigos – Um brinde que transforma vidas | Rotary Natal Reis Magos</title>
+<meta name="description" content="Vinho Amigos: projeto do Rotary Club de Natal Reis Magos. Vinhos chilenos rosé, branco ou tinto em embalagem presenteável.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="nav">
-  <a href="#topo" class="brand"><img src="img/logo.jpg" alt="Logo Vinho Amigos"><span>Vinho Amigos</span></a>
+  <a href="#topo" class="brand">Amigos</a>
   <nav>
     <a href="#projeto">O Projeto</a>
-    <a href="#vinho">O Vinho</a>
-    <a href="#impacto">Impacto</a>
-    <a href="#reservar" class="btn small">Reservar</a>
+    <a href="#vinhos">Vinhos</a>
+    <a href="#encomendar" class="btn small">Encomendar</a>
   </nav>
 </header>
 
-<section id="topo" class="hero" style="background-image:linear-gradient(rgba(60,10,25,.65),rgba(60,10,25,.75)),url(img/hero.jpg)">
-  <p class="eyebrow">Rotary Club de Natal Reis Magos</p>
-  <h1>Brinde com propósito</h1>
-  <p class="lead">Cada garrafa do Vinho Amigos transforma-se em ações para a nossa comunidade.</p>
-  <a href="#reservar" class="btn">Reserve o seu vinho</a>
+<section id="topo" class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Rotary Club de Natal Reis Magos</p>
+    <h1>Amigos</h1>
+    <p class="sub">Um brinde que transforma vidas</p>
+    <p class="lead">Aproveite o momento festivo e encomende seu vinho AMIGOS!</p>
+    <a href="#encomendar" class="btn">Encomendar agora</a>
+  </div>
+  <img src="img/card.jpg" alt="Vinhos Amigos rosé, branco e tinto" class="hero-card">
 </section>
 
 <section id="projeto" class="wrap two">
   <div>
-    <h2>O Projeto</h2>
-    <p>O <strong>Vinho Amigos</strong> é uma iniciativa beneficente do Rotary Club de Natal Reis Magos. Reunimos amigos, apoiadores e empresas em torno de um brinde solidário, e toda a renda é revertida em projetos sociais.</p>
-    <p>Servir acima de si mesmo é o nosso lema, e cada taça é um gesto de amizade.</p>
+    <h2>Juntos, transformando vidas</h2>
+    <p>O <strong>Amigos</strong> é uma plataforma perene de arrecadação do Rotary Club de Natal Reis Magos. Cada garrafa une pessoas em torno de um brinde solidário, e a renda gera impacto duradouro na comunidade.</p>
+    <p>Vinhos chilenos selecionados, em embalagem presenteável, para celebrar e presentear com propósito.</p>
+    <p class="tag">Crie impacto duradouro</p>
   </div>
-  <img src="img/logo.jpg" alt="Emblema do projeto" class="round">
+  <div class="glass">
+    <b>3</b><span>vinhos chilenos: rosé, branco e tinto</span>
+    <b>1</b><span>brinde que transforma vidas</span>
+  </div>
 </section>
 
-<section id="vinho" class="band">
-  <div class="wrap two">
-    <img src="img/garrafa.jpg" alt="Garrafa do Vinho Amigos" class="shadow">
-    <div>
-      <h2>O Vinho</h2>
-      <p>Tinto selecionado, com rótulo exclusivo do projeto. Ideal para presentear, celebrar e apoiar uma boa causa.</p>
-      <ul>
-        <li>Rótulo personalizado Vinho Amigos</li>
-        <li>Kits para presente e para empresas</li>
-        <li>Retirada ou entrega em Natal/RN</li>
-      </ul>
+<section id="vinhos" class="band">
+  <div class="wrap center">
+    <h2>Escolha o seu Amigos</h2>
+    <div class="products">
+      <article><img src="img/rose.jpg" alt="Amigos Vinho Rosé"><h3>Vinho Rosé</h3><a href="#encomendar" data-v="Rosé" class="btn small">Quero este</a></article>
+      <article><img src="img/branco.jpg" alt="Amigos Vinho Branco"><h3>Vinho Branco</h3><a href="#encomendar" data-v="Branco" class="btn small">Quero este</a></article>
+      <article><img src="img/tinto.jpg" alt="Amigos Vinho Tinto"><h3>Vinho Tinto</h3><a href="#encomendar" data-v="Tinto" class="btn small">Quero este</a></article>
     </div>
+    <p class="note">Vinhos chilenos · embalagem presenteável</p>
   </div>
 </section>
 
-<section id="impacto" class="wrap center">
-  <h2>Nosso Impacto</h2>
-  <div class="cards">
-    <div class="card"><b>100%</b><span>da renda líquida revertida em ações sociais</span></div>
-    <div class="card"><b>+ Amigos</b><span>uma rede crescente de apoiadores</span></div>
-    <div class="card"><b>Natal/RN</b><span>comunidade local beneficiada</span></div>
-  </div>
-  <p class="note">Edite estes números com os dados reais do projeto.</p>
-</section>
-
-<section id="reservar" class="band">
-  <div class="wrap narrow center">
-    <h2>Reserve o seu Vinho Amigos</h2>
-    <form id="form">
-      <input name="nome" placeholder="Seu nome" required>
-      <input name="tel" placeholder="WhatsApp com DDD" required>
-      <input name="qtd" type="number" min="1" value="1" aria-label="Quantidade de garrafas" required>
-      <textarea name="obs" placeholder="Observações (opcional)"></textarea>
-      <button class="btn" type="submit">Reservar pelo WhatsApp</button>
-    </form>
-  </div>
+<section id="encomendar" class="wrap narrow center">
+  <h2>Encomende seu vinho</h2>
+  <p>Preencha e finalize pelo WhatsApp.</p>
+  <form id="form">
+    <input name="nome" placeholder="Seu nome" required>
+    <select name="vinho" aria-label="Tipo de vinho">
+      <option>Rosé</option><option>Branco</option><option>Tinto</option>
+    </select>
+    <input name="qtd" type="number" min="1" value="1" aria-label="Quantidade de garrafas" required>
+    <textarea name="obs" placeholder="Observações (opcional)"></textarea>
+    <button class="btn" type="submit">Encomendar pelo WhatsApp</button>
+  </form>
 </section>
 
 <footer>
-  <img src="img/logo.jpg" alt="" height="48">
-  <p>Vinho Amigos · Rotary Club de Natal Reis Magos · Natal/RN</p>
-  <p><a href="https://wa.me/5584996331397" style="color:#d4a52c">WhatsApp: +55 84 99633-1397</a></p>
-  <p class="note">Projeto beneficente. © 2026</p>
+  <p class="brand">Amigos</p>
+  <p>Rotary Club de Natal Reis Magos · Natal/RN</p>
+  <p><a href="https://wa.me/5584996331397">WhatsApp: +55 84 99633-1397</a></p>
 </footer>
 <script src="script.js"></script>
 </body>
