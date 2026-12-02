@@ -61,3 +61,13 @@ footer .brand{display:block;margin-bottom:.4rem}
 .ig{display:inline-flex;align-items:center;vertical-align:middle;color:var(--ouro)}
 .nav nav a.ig{color:var(--ouro)}
 @media(max-width:760px){.nav nav a:not(.btn):not(.ig){display:none}.nav nav{gap:.8rem}}
+.burger{display:none;background:none;border:1px solid var(--ouro);color:var(--ouro);font-size:1.4rem;line-height:1;padding:.3rem .65rem;border-radius:8px;cursor:pointer}
+@media(max-width:760px){
+  .burger{display:block}
+  .nav{flex-wrap:wrap}
+  .nav nav,.nav nav a:not(.btn):not(.ig){display:flex}
+  .nav nav{display:none;order:3;width:100%;flex-direction:column;align-items:flex-start;gap:.2rem;padding:.6rem 0 .4rem}
+  .nav nav.open{display:flex}
+  .nav nav a{padding:.5rem 0;width:100%}
+  .nav nav a.btn{width:auto;margin-top:.4rem}
+}

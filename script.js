@@ -26,3 +26,13 @@ form.addEventListener("submit", e => {
 });
 
 document.getElementById("spons").href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Olá! Tenho interesse em patrocinar o projeto Vinho Amigos.")}`;
+
+const burger = document.getElementById("burger"), menu = document.getElementById("menu");
+burger.addEventListener("click", () => {
+  const aberto = menu.classList.toggle("open");
+  burger.setAttribute("aria-expanded", aberto);
+});
+menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+  menu.classList.remove("open");
+  burger.setAttribute("aria-expanded", "false");
+}));
