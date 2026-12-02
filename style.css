@@ -58,3 +58,6 @@ footer .brand{display:block;margin-bottom:.4rem}
 .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left}
 .row input{width:90px;text-align:center}
 .total{font-weight:700;color:var(--ouro);font-size:1.2rem}
+.ig{display:inline-flex;align-items:center;vertical-align:middle;color:var(--ouro)}
+.nav nav a.ig{color:var(--ouro)}
+@media(max-width:760px){.nav nav a:not(.btn):not(.ig){display:none}.nav nav{gap:.8rem}}
