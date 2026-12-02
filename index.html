@@ -137,10 +137,10 @@
   <p>Preencha e finalize pelo WhatsApp.</p>
   <form id="form">
     <input name="nome" placeholder="Seu nome" required>
-    <select name="vinho" aria-label="Tipo de vinho">
-      <option>Rosé</option><option>Branco</option><option>Tinto</option>
-    </select>
-    <input name="qtd" type="number" min="1" value="1" aria-label="Quantidade de garrafas" required>
+    <div class="row"><label for="q-rose">Vinho Rosé</label><input id="q-rose" data-n="Rosé" class="q" type="number" min="0" value="0"></div>
+    <div class="row"><label for="q-branco">Vinho Branco</label><input id="q-branco" data-n="Branco" class="q" type="number" min="0" value="0"></div>
+    <div class="row"><label for="q-tinto">Vinho Tinto</label><input id="q-tinto" data-n="Tinto" class="q" type="number" min="0" value="0"></div>
+    <p class="total" id="total">Total: R$ 0,00</p>
     <textarea name="obs" placeholder="Observações (opcional)"></textarea>
     <button class="btn" type="submit">Encomendar pelo WhatsApp</button>
   </form>
