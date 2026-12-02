@@ -1,13 +1,6 @@
 const WHATSAPP = "5584996331397";
 const form = document.getElementById("form");
 
-document.querySelectorAll("[data-v]").forEach(a => {
-  const m = `Olá! Quero 1 garrafa do Vinho ${a.dataset.v} do projeto Amigos (R$ 60,00). Como faço para pagar e receber?`;
-  a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`;
-  a.target = "_blank";
-  a.rel = "noopener";
-});
-
 document.getElementById("copiar").addEventListener("click", e => {
   navigator.clipboard.writeText("08.239.387/0001-45").then(() => { e.target.textContent = "Chave copiada!"; });
 });
@@ -28,7 +21,7 @@ form.addEventListener("submit", e => {
   if (!it.length) { alert("Escolha ao menos 1 garrafa."); return; }
   const t = it.reduce((s, i) => s + i.q, 0);
   const lista = it.map(i => `- ${i.q}x Vinho ${i.n}`).join("\n");
-  const msg = `Olá! Quero encomendar do projeto Amigos:\n${lista}\nTotal: ${brl(t * PRECO)}\nNome: ${form.nome.value}\nObs: ${form.obs.value || "-"}`;
+  const msg = `Olá! Quero encomendar do projeto Amigos:\n${lista}\nTotal: ${brl(t * PRECO)}\nVou pagar via Pix (chave CNPJ 08.239.387/0001-45) e já envio o comprovante aqui.\nGostaria de saber como posso receber.\nNome: ${form.nome.value}\nObs: ${form.obs.value || "-"}`;
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
 });
 
